@@ -1,6 +1,6 @@
 # Appointment No-Show Insights
 
-**Tools:** Power BI
+**Tools:** Excel, Python (pandas, Matplotlib), SQL (SQLite), Power BI
 
 Analysed 110K+ medical appointments in Vitória, Brazil (Apr–Jun 2016) in a 3-page dashboard.
 
